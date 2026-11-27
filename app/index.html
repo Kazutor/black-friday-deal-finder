@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="DealSift — 53 real Black Friday 2026 deals at 7 stores, each price checked by hand against the store or a deals source that names it.">
+<title>DealSift — Black Friday 2026 deals, checked by hand</title>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="masthead">
+  <div class="masthead-inner">
+    <a class="brand" href="#/">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" width="30" height="30"><circle cx="14" cy="14" r="9" fill="none" stroke="currentColor" stroke-width="3"/><line x1="21" y1="21" x2="29" y2="29" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><line x1="10" y1="14" x2="18" y2="14" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><line x1="14" y1="10" x2="14" y2="18" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>
+      </span>
+      <span class="brand-name">DealSift</span>
+      <span class="brand-tag">Black Friday 2026</span>
+    </a>
+    <p class="masthead-sub">Every price checked by hand. Every discount worked out from the two prices. No inflated “was” prices slipped past.</p>
+  </div>
+</header>
+
+<section class="stats" id="stats" aria-label="Deal summary"></section>
+
+<section class="controls" aria-label="Search and filters">
+  <div class="controls-row">
+    <label class="search-box">
+      <span class="visually-hidden">Search deals</span>
+      <input id="search" type="search" placeholder="Search a product or store — try “airpods”" autocomplete="off">
+    </label>
+    <label class="select-wrap">Store
+      <select id="store-filter"></select>
+    </label>
+    <label class="select-wrap">Discount
+      <select id="discount-filter">
+        <option value="0">Any discount</option>
+        <option value="20">20% off or more</option>
+        <option value="30">30% off or more</option>
+        <option value="40">40% off or more</option>
+        <option value="50">50% off or more</option>
+      </select>
+    </label>
+    <label class="select-wrap">Sort by
+      <select id="sort">
+        <option value="best">Best deals first</option>
+        <option value="discount">Biggest discount %</option>
+        <option value="saving">Biggest saving $</option>
+        <option value="price">Lowest price</option>
+      </select>
+    </label>
+    <label class="lows-toggle"><input id="lows-only" type="checkbox"> New lows only</label>
+  </div>
+  <div class="chips" id="category-chips" role="group" aria-label="Filter by category"></div>
+  <p class="result-line" id="result-line" aria-live="polite"></p>
+</section>
+
+<main>
+  <div class="deals" id="deals"></div>
+  <p class="empty" id="empty" hidden>No deals match that search. Loosen a filter or clear the search box.</p>
+</main>
+
+<section class="compare-note" id="compare-note">
+  <h2>Same product, different stores</h2>
+  <p>Four products in this finder are sold at more than one store. We list every store's price on the card, cheapest first, so you can see at a glance who actually has the best price.</p>
+  <ul>
+    <li><strong>AirPods Pro 3</strong> — Amazon $149 · Walmart $149 · Target $149.99 · Best Buy $149.99</li>
+    <li><strong>MacBook Air 13″ M5</strong> — Amazon $989 · Best Buy $999</li>
+    <li><strong>Apple Watch Series 12, 42mm</strong> — Amazon $299 · Walmart $299 · Best Buy $329</li>
+    <li><strong>Apple Watch SE 3, 40mm</strong> — Amazon $179 · Walmart $179</li>
+  </ul>
+</section>
+
+<footer class="method">
+  <h2>How we checked these deals</h2>
+  <p>Each deal was found and its price read on Black Friday week, 20–27 November 2026, at the named store or in a deals source that names the store — Best Buy's Black Friday release, 9to5Toys' Amazon coverage, Tom's Guide, Digital Citizen's Walmart roundup, TradingView / Benzinga, and Costco's own Black Friday page. Every card shows the date its price was checked and the source that showed it. The discount on each card is worked out from the two prices shown, so it always adds up. Prices move during the sale — open the store link to confirm before you buy.</p>
+  <p>DealSift is independent. Store names and product names belong to their owners; links go to the product's page at the store. Streaming prices are monthly, for the term shown on the card.</p>
+  <p class="method-foot">53 deals · 7 stores · 9 categories · $8,304 of total savings · checked 20–27 Nov 2026</p>
+</footer>
+</body>
+</html>
