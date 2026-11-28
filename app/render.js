@@ -48,7 +48,7 @@ export function renderStats(allDeals) {
     `<span><b>${newLows}</b> new lows</span>` +
     `<span>up to <b>${best}%</b> off</span>` +
     `<span><b>${money(totalSaving)}</b> total savings</span>` +
-    `<span>checked <b>20–27 Nov 2026</b></span>`;
+    `<span>checked <b>20–28 Nov 2026</b></span>`;
 }
 
 export function renderChips(allDeals, activeCat, onPick) {

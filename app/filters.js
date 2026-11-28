@@ -6,6 +6,7 @@ export const CATEGORIES = [
   "TVs",
   "Laptops",
   "Apple & wearables",
+  "Phones & wearables",
   "Audio",
   "Gaming",
   "Smart home",
